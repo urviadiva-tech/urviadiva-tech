@@ -12,7 +12,7 @@ Through academic and hands-on projects, I have gained experience in Python, SQL,
 
 I am continuously strengthening my technical and analytical skills by working on real-world problems, experimenting with new tools, and improving my understanding of the complete data science workflow — from data preprocessing and model development to evaluation and deployment.
 
-I am particularly interested in **Data Analytics, Machine Learning, and applied AI**.
+I am particularly interested in **Data Analytics, Cloud Computing, Machine Learning, and applied AI**.
 
 ---
 
