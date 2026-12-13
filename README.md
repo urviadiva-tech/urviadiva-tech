@@ -1,47 +1,70 @@
-# Urvi Adivarekar
+### Urvi Surendra Adivarekar
 
-📊 Data Science Student
-🌱 Learning through hands-on projects
-✨ Exploring data analysis and real-world applications
+**Data Science Student | Aspiring Data Analyst | Machine Learning Enthusiast**
 
 ---
 
-## About Me
+### About Me
 
-I am currently focusing on data science and building my skills through practical projects.
-I enjoy working with data, performing analysis, and creating visualizations to understand patterns and insights.
+I am a Data Science student passionate about using data to solve practical problems and uncover meaningful insights. I enjoy exploring datasets, identifying patterns, building predictive models, and translating analytical results into useful applications.
 
----
+Through academic and hands-on projects, I have gained experience in Python, SQL, machine learning, natural language processing, data visualization, and API development. I have worked on projects involving demand forecasting, inventory optimization, text classification, cloud-based applications, and business intelligence dashboards.
 
-## Projects
+I am continuously strengthening my technical and analytical skills by working on real-world problems, experimenting with new tools, and improving my understanding of the complete data science workflow — from data preprocessing and model development to evaluation and deployment.
 
-### 🔹 Data Analysis using Python
-
-Performed exploratory data analysis (EDA) on a Kaggle dataset using Pandas, NumPy, Matplotlib, and Seaborn to extract insights and visualize patterns.
-
-### 🔹 GCP ETL Pipeline
-
-Built an end-to-end ETL pipeline using BigQuery and Workflows.
-
-### 🔹 CI/CD Pipeline (Work in Progress)
-
-Explored CI/CD concepts using GitHub and AWS to understand deployment workflows.
-
-### 🔹 Algorithm Performance Comparator (Java)
-
-Developed a Java-based tool to compare performance of different algorithms.
+I am particularly interested in **Data Analytics, Machine Learning, and applied AI**.
 
 ---
 
-## Tech Stack
+### Featured Projects
 
-Python • SQL • Pandas • NumPy • Matplotlib • Seaborn • Java • Git • GitHub
+### 1. AI-Powered Smart Warehouse Analytics & Inventory Optimization
+Developed a machine learning-based demand forecasting system using Random Forest, with explainability through SHAP and an API built using FastAPI.
+
+### 2. NLP-Based News Headlines Classification using BERT
+Explored transformer-based natural language processing for classifying news headlines.
+
+### 3. Cloud Misconfiguration Detection API
+Developed an API-based project focused on identifying cloud configuration issues using FastAPI.
+
+### 4. Digital Payment Analytics Dashboard
+Created a business intelligence dashboard to analyze digital payment data and visualize key performance indicators.
+
+### 5. Auditing Derived Numerical Claims in Long-Context LLM Financial Summaries
+Exploring methods to distinguish valid numerical reasoning from hallucinated claims in financial summaries.
+
+### 6. Probabilistic Medicine Demand Forecasting
+Working on demand forecasting and expiry-aware replenishment optimization for medicine inventory.
 
 ---
 
-## GitHub Stats
+### Technical Skills
 
-![stats](https://github-readme-stats.vercel.app/api?username=urviadiva-tech\&show_icons=true\&hide_border=true\&bg_color=00000000)
+**Programming:** Python, SQL, Java
+
+**Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
+
+**Data Visualization:** Matplotlib, Seaborn, Power BI, Tableau
+
+**Machine Learning:** Scikit-learn, Random Forest, Model Evaluation, SHAP
+
+**Deep Learning & NLP:** BERT, Natural Language Processing
+
+**Development & Cloud:** FastAPI, REST APIs, Docker, AWS, Google Cloud Platform
+
+**Tools:** Git, GitHub, Jupyter Notebook, VS Code
 
 ---
 
+### Currently Learning
+
+- Advanced Data Analytics and Machine Learning
+- Model Explainability and Deployment
+- Natural Language Processing and Generative AI
+- Cloud-Based Data Solutions
+
+---
+
+### Connect With Me
+- **LinkedIn:** linkedin.com/in/urvi-a-68b3a8370
+- **Email:** urviadivarekar05@gmail.com
