@@ -67,4 +67,4 @@ Working on demand forecasting and expiry-aware replenishment optimization for me
 
 ### Connect With Me
 - **LinkedIn:** linkedin.com/in/urvi-a-68b3a8370
-- **Email:** urviadivarekar05@gmail.com
+- **Email:** adivaurvi11@gmail.com 
