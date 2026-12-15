@@ -30,12 +30,6 @@ Developed an API-based project focused on identifying cloud configuration issues
 ### 4. Digital Payment Analytics Dashboard
 Created a business intelligence dashboard to analyze digital payment data and visualize key performance indicators.
 
-### 5. Auditing Derived Numerical Claims in Long-Context LLM Financial Summaries
-Exploring methods to distinguish valid numerical reasoning from hallucinated claims in financial summaries.
-
-### 6. Probabilistic Medicine Demand Forecasting
-Working on demand forecasting and expiry-aware replenishment optimization for medicine inventory.
-
 ---
 
 ### Technical Skills
