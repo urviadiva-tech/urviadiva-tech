@@ -62,9 +62,3 @@ Working on demand forecasting and expiry-aware replenishment optimization for me
 - Model Explainability and Deployment
 - Natural Language Processing and Generative AI
 - Cloud-Based Data Solutions
-
----
-
-### Connect With Me
-- **LinkedIn:** linkedin.com/in/urvi-a-68b3a8370
-- **Email:** adivaurvi11@gmail.com 
